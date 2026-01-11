@@ -28,9 +28,7 @@ It is open-source and uses the **`.cyp` file extension**.
 ## Example (.cyp)
 
 ```cyp
-create ip = "127.0.0.1";
-create port = 80;
-
+Compute("Hello user");
 Ping(ip);
 Scan_Port(ip, port);
 Export_Report("json");
